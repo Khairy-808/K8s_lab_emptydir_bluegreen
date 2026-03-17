@@ -252,8 +252,4 @@ In this lab, we:
 **Mohannad Khairy**
 DevOps Engineer 🚀
 
----
 
-## ⭐ Support
-
-If you found this useful, give it a ⭐ on GitHub!
