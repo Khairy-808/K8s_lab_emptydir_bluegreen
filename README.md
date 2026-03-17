@@ -1,4 +1,4 @@
-# 🚀 Kubernetes Lab 4 — emptyDir & Blue-Green Deployment
+# 🚀 Kubernetes Lab  — emptyDir & Blue-Green Deployment
 
 ## 📌 Overview
 In this lab, we deployed a logging application inside a Kubernetes cluster to explore:
